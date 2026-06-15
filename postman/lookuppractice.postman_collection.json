@@ -1,0 +1,535 @@
+{
+  "info": {
+    "_postman_id": "280f3763-60b7-466d-921f-5491efd0016a",
+    "name": "lookuppractice",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53360166",
+    "_collection_link": "https://go.postman.co/collection/53360166-280f3763-60b7-466d-921f-5491efd0016a?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "http://localhost:3006/create/department",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\" : \"Sales\",\r\n    \"location\" : \"Bengaluru Branch Office\"\r\n    \r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3006/create/department",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "create",
+            "department"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/create/user",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \r\n  \"name\": \"Mili\",\r\n  \"email\": \"mili@gmail.com\",\r\n  \"role\": \"employee\",\r\n  \"departmentId\": \"6a2fba85ea97cce3e54fd740\",\r\n  \"salary\": 200000\r\n\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3006/create/user",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "create",
+            "user"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/create/project",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Payroll Processing System\",\r\n    \"departmentId\": \"6a2fba85ea97cce3e54fd740\",\r\n    \"budget\": 250000,\r\n    \"status\": \"completed\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3006/create/project",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "create",
+            "project"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/create/task",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"title\": \"Setup MongoDB Database\",\r\n    \"assignedTo\": \"6a2fbc3e9a092d755a6cb61c\",\r\n    \"projectId\": \"6a2fbdce97bfd3f629cdc9c4\",\r\n    \"status\": \"pending\",\r\n    \"hoursWorked\": 6\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3006/create/task",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "create",
+            "task"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/question1",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3006/question11",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "question11"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/question2",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3006/question2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "question2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/question3",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3006/question3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "question3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/question4",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3006/question4",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "question4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/question5",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3006/question5",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "question5"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/question6",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3006/question6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "question6"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/question7",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3006/question7",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "question7"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/question9",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3006/question9",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "question9"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/question10",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3006/question10",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "question10"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/question11",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3006/question11",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "question11"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/question12",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3006/question12",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "question12"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/question12",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3006/question12",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "question12"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/question13",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3006/question13",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "question13"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/question14",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3006/question14",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "question14"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/question16",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3006/question16",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "question16"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/question17",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3006/question17",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "question17"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/question18",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3006/question18",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "question18"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:3006/question19",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3006/question19",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3006",
+          "path": [
+            "question19"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
